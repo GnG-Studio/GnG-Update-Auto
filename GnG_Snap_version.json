@@ -1,23 +1,19 @@
 {
     "plugin_name": "gng-snap",
-    "version": "1.0.8",
-    "download_url": "https://github.com/GnG-Studio/GnG-Update-Auto/releases/download/snap-v1.0.8/win-unpacked.zip",
+    "version": "1.0.9",
+    "download_url": "https://github.com/GnG-Studio/GnG-Update-Auto/releases/download/snap-v1.0.9/win-unpacked.zip",
     "release_notes": [
         "English:",
-        "- Image & Canvas Resize Tool: Easily resize your images or canvas by pixel dimensions or percentages with aspect ratio lock to prevent distortion. Annotations and drawings scale automatically.",
-        "- Standard Size Presets: Quick-select popular formats (Full HD, 4K, Social Story 9:16, Banner, Avatar) or use instant percentage buttons (50%, 75%, 200%).",
-        "- Automatic Memory (RAM) Release: Automatically clears temporary memory after 2 minutes of inactivity post-task, or immediately when the window is minimized or the screen is locked.",
-        "- Manual RAM Cleaner: Added a 'Free RAM Now' button in Settings to instantly optimize memory whenever needed.",
-        "- In-Editor Hotkeys Cheat Sheet: Quick reference guide for editor keyboard shortcuts added to Settings (e.g. Ctrl+Alt+I for Resize).",
-        "- UI & Performance Improvements: Cleaner dark theme layout and smoother canvas operations when editing multiple images.",
+        "- Snagit-Style Image Editor Upgrade: Streamlined top toolbar, Quick Styles presets, and a compact 'More' dropdown menu to access hidden tools and canvas actions.",
+        "- True 1:1 Sharp Screenshot Capture: Lossless PNG capture matched to each monitor's exact physical resolution with HiDPI canvas alignment, fixing blurry text on Windows 125%/150% scaling and multi-monitor setups.",
+        "- Faster & Sharper MP4 Video Recording/Export: Prioritizes H.264 High Profile with higher bitrates and crisp screen-text encoding, fixing slow/stalled MP4 exports.",
+        "- Speed & Stability Boost: Faster post-capture processing, smoother editing, and overall stability improvements.",
 
         "======================================",
         "Tiếng Việt:",
-        "- Đổi kích thước ảnh & Khung vẽ (Resize): Dễ dàng phóng to, thu nhỏ ảnh theo pixel hoặc phần trăm. Tự động giữ tỉ lệ tránh méo ảnh và tự co giãn các nét vẽ, chữ viết theo cỡ ảnh mới.",
-        "- Kích thước mẫu thông dụng: Chọn nhanh các cỡ ảnh phổ biến (Full HD, 4K, Story điện thoại, Banner, Avatar) hoặc chọn tỉ lệ % nhanh (50%, 75%, 200%).",
-        "- Tự động giải phóng bộ nhớ (RAM): Tự động dọn dẹp bộ nhớ đệm sau 2 phút không dùng, hoặc ngay khi thu nhỏ cửa sổ và khóa màn hình máy tính.",
-        "- Nút dọn RAM chủ động: Bổ sung nút 'Giải Phóng RAM Ngay' trong mục Cài đặt để bạn tối ưu tốc độ máy bất kỳ lúc nào.",
-        "- Bảng tra cứu phím tắt: Thêm danh sách phím tắt chỉnh sửa ảnh nhanh trong Cài đặt (nhấn Ctrl+Alt+I để mở đổi kích thước ảnh).",
-        "- Cải tiến giao diện & Tốc độ: Tinh chỉnh giao diện tối dịu mắt hơn, ứng dụng hoạt động mượt mà và nhẹ máy hơn khi làm việc liên tục."
+        "- Nâng cấp trình chỉnh sửa ảnh chuẩn Snagit: Thanh công cụ gọn gàng, bộ Quick Styles tiện lợi và menu 'Thêm' hiển thị đầy đủ các công cụ ẩn cùng thao tác ảnh/khung nền.",
+        "- Nâng cao độ sắc nét ảnh chụp 1:1: Chụp PNG không nén đúng độ phân giải vật lý từng màn hình và căn chỉnh canvas chuẩn HiDPI, khắc phục tình trạng mờ chữ trên Windows DPI 125%/150% và đa màn hình.",
+        "- Quay & xuất video MP4 nhanh và nét hơn: Ưu tiên chuẩn H.264 High Profile, bitrate cao tối ưu độ nét chữ màn hình và khắc phục lỗi xuất MP4 chậm hoặc bị treo.",
+        "- Tối ưu hiệu năng tổng thể: Tăng tốc độ xử lý sau khi chụp và cải thiện độ ổn định khi sử dụng."
     ]
 }
